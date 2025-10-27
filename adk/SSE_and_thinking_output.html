@@ -1,0 +1,367 @@
+<!-- vim: set nomodeline: -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>/Users/maxind/Documents/notes/scratch.md</title>
+<meta name="colorscheme" content="tokyonight-moon"></meta>
+<style>
+* {font-family: "JetBrainsMono NFM",monospace}
+body {background-color: #000000; color: #c8d3f5}
+.-variable-parameter {color: #ffc777}
+.-spell {}
+.Function {color: #82aaff}
+.String {color: #c3e88d}
+.-markup-heading-1-markdown {font-weight: bold; color: #82aaff}
+.-markup-heading-2-markdown {font-weight: bold; color: #ffc777}
+.-punctuation-special-markdown {color: #ff966c}
+.-label {color: #82aaff}
+</style>
+</head>
+<body style="display: flex">
+<pre>
+<span class="-markup-heading-1-markdown"># <span class="-spell">Ran command</span>
+</span><span class="String"><span class="String">```</span><span class="-label"><span class="-label">sh</span></span>
+<span class="Function">❯</span> <span class="-variable-parameter">python3</span> <span class="-variable-parameter">contributing/samples/hello_world/main.py</span>
+<span class="String">```</span>
+</span>
+<span class="-markup-heading-1-markdown"># <span class="-spell">Important bits of the output</span>
+</span><span class="-markup-heading-2-markdown">## <span class="-spell">Though is present</span>
+</span><span class="String"><span class="String">```</span>
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;thought&quot;: true,
+        &quot;text&quot;: &quot;**Contemplating Die Rolling**\n\nI've been figuring out how to fulfill the user's request. The user needs a 100-sided die rolled. I see the `roll_die` tool, and its `sides` parameter, which accepts an integer, seems perfect. I'm planning to call the tool with the `sides` set to 100. It's a straightforward process!\n\n\n&quot;
+      }
+    ],
+    &quot;role&quot;: &quot;model&quot;
+  },
+...
+}
+<span class="String">```</span>
+</span><span class="-markup-heading-2-markdown">## <span class="-spell">Function calls are present as well</span>
+</span><span class="String"><span class="String">```</span>
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;function_call&quot;: {
+          &quot;id&quot;: &quot;adk-a425e99b-c8db-431f-a049-57aab2a23666&quot;,
+          &quot;args&quot;: {
+            &quot;sides&quot;: 100
+          },
+          &quot;name&quot;: &quot;roll_die&quot;
+        }
+      }
+    ],
+    &quot;role&quot;: &quot;model&quot;
+  },
+  ...
+}
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;function_response&quot;: {
+          &quot;id&quot;: &quot;adk-a425e99b-c8db-431f-a049-57aab2a23666&quot;,
+          &quot;name&quot;: &quot;roll_die&quot;,
+          &quot;response&quot;: {
+            &quot;result&quot;: 64
+          }
+        }
+      }
+    ],
+    &quot;role&quot;: &quot;user&quot;
+  },
+  ...
+}
+<span class="String">```</span>
+</span>
+<span class="-markup-heading-1-markdown"># <span class="-spell">The full output</span>
+</span><span class="String"><span class="String">```</span>
+Log setup complete: /tmp/agents_log/agent.20251027_214850.log
+To access latest log: tail -F /tmp/agents_log/agent.latest.log
+Start time: 1761601730.8462548
+------------------------------------
+** User says: {'parts': [{'text': 'Roll a die with 100 sides'}], 'role': 'user'}
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;thought&quot;: true,
+        &quot;text&quot;: &quot;**Contemplating Die Rolling**\n\nI've been figuring out how to fulfill the user's request. The user needs a 100-sided die rolled. I see the `roll_die` tool, and its `sides` parameter, which accepts an integer, seems perfect. I'm planning to call the tool with the `sides` set to 100. It's a straightforward process!\n\n\n&quot;
+      }
+    ],
+    &quot;role&quot;: &quot;model&quot;
+  },
+  &quot;partial&quot;: true,
+  &quot;usage_metadata&quot;: {
+    &quot;traffic_type&quot;: &quot;ON_DEMAND&quot;
+  },
+  &quot;invocation_id&quot;: &quot;e-2f9f9ec7-57e4-41a6-a516-af45354d97f5&quot;,
+  &quot;author&quot;: &quot;hello_world_agent&quot;,
+  &quot;actions&quot;: {
+    &quot;state_delta&quot;: {},
+    &quot;artifact_delta&quot;: {},
+    &quot;requested_auth_configs&quot;: {}
+  },
+  &quot;id&quot;: &quot;7c86bacd-88bf-44a3-8fac-9e814ff025eb&quot;,
+  &quot;timestamp&quot;: 1761601730.848371
+}
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;thought&quot;: true,
+        &quot;text&quot;: &quot;**Contemplating Die Rolling**\n\nI've been figuring out how to fulfill the user's request. The user needs a 100-sided die rolled. I see the `roll_die` tool, and its `sides` parameter, which accepts an integer, seems perfect. I'm planning to call the tool with the `sides` set to 100. It's a straightforward process!\n\n\n&quot;
+      }
+    ],
+    &quot;role&quot;: &quot;model&quot;
+  },
+  &quot;usage_metadata&quot;: {
+    &quot;candidates_token_count&quot;: 5,
+    &quot;candidates_tokens_details&quot;: [
+      {
+        &quot;modality&quot;: &quot;TEXT&quot;,
+        &quot;token_count&quot;: 5
+      }
+    ],
+    &quot;prompt_token_count&quot;: 494,
+    &quot;prompt_tokens_details&quot;: [
+      {
+        &quot;modality&quot;: &quot;TEXT&quot;,
+        &quot;token_count&quot;: 494
+      }
+    ],
+    &quot;thoughts_token_count&quot;: 61,
+    &quot;total_token_count&quot;: 560,
+    &quot;traffic_type&quot;: &quot;ON_DEMAND&quot;
+  },
+  &quot;invocation_id&quot;: &quot;e-2f9f9ec7-57e4-41a6-a516-af45354d97f5&quot;,
+  &quot;author&quot;: &quot;hello_world_agent&quot;,
+  &quot;actions&quot;: {
+    &quot;state_delta&quot;: {},
+    &quot;artifact_delta&quot;: {},
+    &quot;requested_auth_configs&quot;: {}
+  },
+  &quot;id&quot;: &quot;3bfb8bb7-360c-4bdb-9a4b-d0a385aa8ba5&quot;,
+  &quot;timestamp&quot;: 1761601734.777689
+}
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;thought_signature&quot;: &quot;CiQB4_H_Xn8dL6-0Ae5BZX4q_0qpc1CUl55OyJMLwAU0vouip1AKVAHj8f9e1czYHXgSCR5A8UoY1rH73t6NJ6Gp4sOK01G6VDwv2HM81GdE6gehEG1-e4N3JPndgTyraY0frenM5ou0cvXVtILNE1m0165y7kzEacv63wpoAePx_15rx8jQ0KogNNAocsbuMsu5kyP7nm7nnfiQBJEFOO5fFSAi_keQl2C0-MaVQjN9U25SBuKTNFCbARvWIhq2ugXlZzmiN1mrs_uesz0X1E0cpBu7I5JQoo0OE3w7gu9eTgF52kkKdwHj8f9ePv3R50O5-mapKdNMepRuWIYqn2EJdCtfUXcxu4UxJEU3wucNk2MEYVq-LX9WXZQzX8TASo_H58qcnler9aQHPIowj6MnGZH8bwdGBCka-kooV8aoiQYM6UpJnF6zZTm88ge9WNXy5lAjFVRmjKInYfSj&quot;,
+        &quot;function_call&quot;: {
+          &quot;id&quot;: &quot;adk-a425e99b-c8db-431f-a049-57aab2a23666&quot;,
+          &quot;args&quot;: {
+            &quot;sides&quot;: 100
+          },
+          &quot;name&quot;: &quot;roll_die&quot;
+        }
+      }
+    ],
+    &quot;role&quot;: &quot;model&quot;
+  },
+  &quot;finish_reason&quot;: &quot;STOP&quot;,
+  &quot;usage_metadata&quot;: {
+    &quot;candidates_token_count&quot;: 5,
+    &quot;candidates_tokens_details&quot;: [
+      {
+        &quot;modality&quot;: &quot;TEXT&quot;,
+        &quot;token_count&quot;: 5
+      }
+    ],
+    &quot;prompt_token_count&quot;: 494,
+    &quot;prompt_tokens_details&quot;: [
+      {
+        &quot;modality&quot;: &quot;TEXT&quot;,
+        &quot;token_count&quot;: 494
+      }
+    ],
+    &quot;thoughts_token_count&quot;: 61,
+    &quot;total_token_count&quot;: 560,
+    &quot;traffic_type&quot;: &quot;ON_DEMAND&quot;
+  },
+  &quot;invocation_id&quot;: &quot;e-2f9f9ec7-57e4-41a6-a516-af45354d97f5&quot;,
+  &quot;author&quot;: &quot;hello_world_agent&quot;,
+  &quot;actions&quot;: {
+    &quot;state_delta&quot;: {},
+    &quot;artifact_delta&quot;: {},
+    &quot;requested_auth_configs&quot;: {}
+  },
+  &quot;long_running_tool_ids&quot;: [],
+  &quot;id&quot;: &quot;35c18ee1-9027-42ce-a59b-e5e8571fc0c3&quot;,
+  &quot;timestamp&quot;: 1761601734.7859
+}
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;function_response&quot;: {
+          &quot;id&quot;: &quot;adk-a425e99b-c8db-431f-a049-57aab2a23666&quot;,
+          &quot;name&quot;: &quot;roll_die&quot;,
+          &quot;response&quot;: {
+            &quot;result&quot;: 64
+          }
+        }
+      }
+    ],
+    &quot;role&quot;: &quot;user&quot;
+  },
+  &quot;invocation_id&quot;: &quot;e-2f9f9ec7-57e4-41a6-a516-af45354d97f5&quot;,
+  &quot;author&quot;: &quot;hello_world_agent&quot;,
+  &quot;actions&quot;: {
+    &quot;state_delta&quot;: {
+      &quot;rolls&quot;: [
+        64
+      ]
+    },
+    &quot;artifact_delta&quot;: {},
+    &quot;requested_auth_configs&quot;: {}
+  },
+  &quot;id&quot;: &quot;fb671530-dc75-47c5-b7c4-2afc910b20e6&quot;,
+  &quot;timestamp&quot;: 1761601734.787102
+}
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;thought&quot;: true,
+        &quot;text&quot;: &quot;**Responding to the Roll**\n\nThe tool confirmed the die roll. My response will simply state the result of the 100-sided die roll, which is 64. I'm finalizing the exact phrasing now.\n\n\n&quot;
+      }
+    ],
+    &quot;role&quot;: &quot;model&quot;
+  },
+  &quot;partial&quot;: true,
+  &quot;usage_metadata&quot;: {
+    &quot;traffic_type&quot;: &quot;ON_DEMAND&quot;
+  },
+  &quot;invocation_id&quot;: &quot;e-2f9f9ec7-57e4-41a6-a516-af45354d97f5&quot;,
+  &quot;author&quot;: &quot;hello_world_agent&quot;,
+  &quot;actions&quot;: {
+    &quot;state_delta&quot;: {},
+    &quot;artifact_delta&quot;: {},
+    &quot;requested_auth_configs&quot;: {}
+  },
+  &quot;id&quot;: &quot;53e359eb-a797-483d-b086-ca7727d68b26&quot;,
+  &quot;timestamp&quot;: 1761601734.792045
+}
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;thought&quot;: true,
+        &quot;text&quot;: &quot;**Verifying the Output**\n\nI'm checking that the tool's output, a result of 64, is accurately reflected in my response. Ensuring precision in relaying this detail is key. All systems are go.\n\n\n&quot;
+      }
+    ],
+    &quot;role&quot;: &quot;model&quot;
+  },
+  &quot;partial&quot;: true,
+  &quot;usage_metadata&quot;: {
+    &quot;traffic_type&quot;: &quot;ON_DEMAND&quot;
+  },
+  &quot;invocation_id&quot;: &quot;e-2f9f9ec7-57e4-41a6-a516-af45354d97f5&quot;,
+  &quot;author&quot;: &quot;hello_world_agent&quot;,
+  &quot;actions&quot;: {
+    &quot;state_delta&quot;: {},
+    &quot;artifact_delta&quot;: {},
+    &quot;requested_auth_configs&quot;: {}
+  },
+  &quot;id&quot;: &quot;50df586f-3840-4f0f-9c0b-410559f5112f&quot;,
+  &quot;timestamp&quot;: 1761601738.607419
+}
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;thought_signature&quot;: &quot;CiQB4_H_XkFk9BYFwKjNtfi7LyS0aLmzugsBSOv5hUf0ci6XtlsKUwHj8f9e7uJ-14rxb89PEDMMlels8tsIltd_mm7Q5l6-ZjQ0_b7Z03h9dBsn3gD8IpFonnKBd-y1FL9PYVaLyjZ2G3HA05ekNiFGX1rOei3Gq0oxCmcB4_H_Xr7nLJOzRGDaXEUFkLdmSGRrhz_KJ2XrtMVOBLcKS1Q7eIj5wEyWmxw5xgj0NpAoNfaoYF5yHiMuKow0kVEPGAiHE_FnVcT6vCrSJbQgNgmml_Et-WZ_XCFlKYBoOtJX2-PVCoEBAePx_17ODn6uv6b7ucEidY0WU0-sWcPa3CJKuVDqNsz2baSRuCeI3G6AzKfBC5eYQ5KZNmWMl2DnazyyeUmoPucsJEgdpHGMY-rq0dzKQ804D0niK6k9Wb5rKJKAQ1Y8jZVK-YauvkRtZ29YMLXr05_fLfTmzvzib9HZ1aQ56ourCigB4_H_XgeHMraB0Z9S_eZMem6m5YB3gpn-4TvINQwAs4lrriivSvs_&quot;,
+        &quot;text&quot;: &quot;You rolled a 64&quot;
+      }
+    ],
+    &quot;role&quot;: &quot;model&quot;
+  },
+  &quot;partial&quot;: true,
+  &quot;finish_reason&quot;: &quot;STOP&quot;,
+  &quot;usage_metadata&quot;: {
+    &quot;candidates_token_count&quot;: 6,
+    &quot;candidates_tokens_details&quot;: [
+      {
+        &quot;modality&quot;: &quot;TEXT&quot;,
+        &quot;token_count&quot;: 6
+      }
+    ],
+    &quot;prompt_token_count&quot;: 593,
+    &quot;prompt_tokens_details&quot;: [
+      {
+        &quot;modality&quot;: &quot;TEXT&quot;,
+        &quot;token_count&quot;: 593
+      }
+    ],
+    &quot;thoughts_token_count&quot;: 76,
+    &quot;total_token_count&quot;: 675,
+    &quot;traffic_type&quot;: &quot;ON_DEMAND&quot;
+  },
+  &quot;invocation_id&quot;: &quot;e-2f9f9ec7-57e4-41a6-a516-af45354d97f5&quot;,
+  &quot;author&quot;: &quot;hello_world_agent&quot;,
+  &quot;actions&quot;: {
+    &quot;state_delta&quot;: {},
+    &quot;artifact_delta&quot;: {},
+    &quot;requested_auth_configs&quot;: {}
+  },
+  &quot;id&quot;: &quot;58f5fcf4-369f-4cfa-ab29-c686941664e4&quot;,
+  &quot;timestamp&quot;: 1761601739.106019
+}
+{
+  &quot;content&quot;: {
+    &quot;parts&quot;: [
+      {
+        &quot;thought&quot;: true,
+        &quot;text&quot;: &quot;**Responding to the Roll**\n\nThe tool confirmed the die roll. My response will simply state the result of the 100-sided die roll, which is 64. I'm finalizing the exact phrasing now.\n\n\n**Verifying the Output**\n\nI'm checking that the tool's output, a result of 64, is accurately reflected in my response. Ensuring precision in relaying this detail is key. All systems are go.\n\n\n&quot;
+      },
+      {
+        &quot;text&quot;: &quot;You rolled a 64&quot;
+      }
+    ],
+    &quot;role&quot;: &quot;model&quot;
+  },
+  &quot;usage_metadata&quot;: {
+    &quot;candidates_token_count&quot;: 6,
+    &quot;candidates_tokens_details&quot;: [
+      {
+        &quot;modality&quot;: &quot;TEXT&quot;,
+        &quot;token_count&quot;: 6
+      }
+    ],
+    &quot;prompt_token_count&quot;: 593,
+    &quot;prompt_tokens_details&quot;: [
+      {
+        &quot;modality&quot;: &quot;TEXT&quot;,
+        &quot;token_count&quot;: 593
+      }
+    ],
+    &quot;thoughts_token_count&quot;: 76,
+    &quot;total_token_count&quot;: 675,
+    &quot;traffic_type&quot;: &quot;ON_DEMAND&quot;
+  },
+  &quot;invocation_id&quot;: &quot;e-2f9f9ec7-57e4-41a6-a516-af45354d97f5&quot;,
+  &quot;author&quot;: &quot;hello_world_agent&quot;,
+  &quot;actions&quot;: {
+    &quot;state_delta&quot;: {},
+    &quot;artifact_delta&quot;: {},
+    &quot;requested_auth_configs&quot;: {}
+  },
+  &quot;id&quot;: &quot;c8985c32-b1ac-4ed2-ab10-9f152cf93cac&quot;,
+  &quot;timestamp&quot;: 1761601739.119541
+}
+[]
+------------------------------------
+End time: 1761601739.1256096
+Total time: 8.279354810714722
+<span class="String">```</span>
+</span>
+</pre>
+</body>
+</html>
